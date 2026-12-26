@@ -7,3 +7,4 @@ TestResults/
 *.suo
 Thumbs.db
 .DS_Store
+publish/

@@ -2,7 +2,9 @@
 
 An analog clock time picker for WPF. Pick the hour and minute on a single clock face, in 12-hour or 24-hour format.
 
-<img src="docs/light.png" width="340" alt="24-hour clock in light mode"> <img src="docs/dark.png" width="340" alt="12-hour clock in dark mode">
+| Light, 24-hour | Dark, 12-hour |
+| --- | --- |
+| ![24-hour clock in light mode](https://raw.githubusercontent.com/pschik/TimePickerClock/main/docs/light.png) | ![12-hour clock in dark mode](https://raw.githubusercontent.com/pschik/TimePickerClock/main/docs/dark.png) |
 
 ## Features
 
@@ -58,7 +60,7 @@ dotnet run --project TimePickerClockTest/TimePickerClockTest
 
 ## License
 
-[MIT](LICENSE)
+[MIT](https://github.com/pschik/TimePickerClock/blob/main/LICENSE)
 
 ## Support
 
